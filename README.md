@@ -1,16 +1,29 @@
-# interf
+# Combined App (Flutter)
 
-A new Flutter project.
+One Flutter app that brings several small apps together behind four tabs.
 
-## Getting Started
+## Tabs
 
-This project is a starting point for a Flutter application.
+- **About:** a short profile with links to GitHub, LinkedIn and Instagram
+- **Apps:** a launcher for the mini apps below
+- **Upload your CV:** a personal profile form with a photo picker
+- **Blog:** read posts and write new ones
 
-A few resources to get you started if this is your first Flutter project:
+## Mini apps
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Weather:** live conditions from the OpenWeatherMap API, through the `weather` package
+- **Calculator:** evaluates expressions with `math_expressions`, and includes a graph plotter and length and weight converters
+- **Quiz:** a login screen, a timed quiz with a score, and a screen for adding your own questions
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Built with
+
+Flutter and Dart, with provider, http, dio, image_picker, url_launcher, syncfusion_flutter_charts, lottie and math_expressions.
+
+## Run it
+
+```bash
+flutter pub get
+flutter run --dart-define=OPENWEATHER_API_KEY=your_key
+```
+
+The weather screen needs a free OpenWeatherMap API key. Pass it in at run time, as above, so it never gets committed.
